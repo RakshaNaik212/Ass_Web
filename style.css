@@ -1,0 +1,99 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffa6f9, #e88bff);
+    background-attachment: fixed;
+    padding: 20px;
+}
+
+/* Header */
+header h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.sub-head {
+    text-align: center;
+    color: #f7f7f7;
+    opacity: 0.9;
+}
+
+/* Homepage card */
+.home-card {
+    background: rgba(255,255,255,0.18);
+    padding: 40px;
+    max-width: 700px;
+    height: 340px;
+    margin: 40px auto;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    color: #fff;
+    text-align: center;
+}
+
+/* Intro text */
+.intro-text {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+.btn {
+    background: #ffffffdd;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+    transform: scale(1.07);
+}
+
+.round-btn {
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-size: 18px;
+}
+
+.btn-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Resume & Bio-data card style */
+.resume-card, .biodata-card {
+    background: rgba(255,255,255,0.22);
+    padding: 40px;
+    max-width: 750px;
+    margin: 40px auto;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.18);
+    color: #fff;
+}
+
+/* Sections */
+h2 {
+    color: #fff;
+    margin-top: 25px;
+    border-left: 5px solid #fff;
+    padding-left: 10px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    opacity: 0.9;
+}
